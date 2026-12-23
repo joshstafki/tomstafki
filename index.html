@@ -4,28 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#050607">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <title>Depths: Lake Maps — Tom Stafki</title>
 <meta name="description" content="Laser-cut layered lake depth maps by Tom Stafki — seven depth bands, from bright shallows to a dark center. Browse available maps or ask about a custom lake.">
-<link rel="canonical" href="https://www.jstafki.com/maps/">
-<link rel="icon" href="/assets/maps/favicon.svg" type="image/svg+xml" sizes="any">
-<link rel="apple-touch-icon" href="/assets/maps/apple-touch-icon.png">
+<link rel="canonical" href="https://tomstafki.com/">
+<link rel="icon" href="/assets/Depths%20Lake%20Maps%20%E2%80%94%20Favicon%201080.png" type="image/png" sizes="1080x1080">
+<link rel="apple-touch-icon" href="/assets/Depths%20Lake%20Maps%20%E2%80%94%20Apple%20Touch%20Icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Depths: Lake Maps">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Depths: Lake Maps — Tom Stafki">
 <meta property="og:description" content="Laser-cut layered lake depth maps by Tom Stafki — seven depth bands, from bright shallows to a dark center. Browse available maps or ask about a custom lake.">
-<meta property="og:url" content="https://www.jstafki.com/maps/">
-<meta property="og:image" content="https://www.jstafki.com/assets/maps/og.png">
+<meta property="og:url" content="https://tomstafki.com/">
+<meta property="og:image" content="https://tomstafki.com/assets/Depths%20Lake%20Maps%20%E2%80%94%20OG%20Card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Layered brass depth map of a lake, bright at the shore and dark at the center, on a near-black background.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Depths: Lake Maps — Tom Stafki">
 <meta name="twitter:description" content="Laser-cut layered lake depth maps by Tom Stafki — seven depth bands, from bright shallows to a dark center. Browse available maps or ask about a custom lake.">
-<meta name="twitter:image" content="https://www.jstafki.com/assets/maps/og.png">
+<meta name="twitter:image" content="https://tomstafki.com/assets/Depths%20Lake%20Maps%20%E2%80%94%20OG%20Card.png">
 <meta name="twitter:image:alt" content="Layered brass depth map of a lake, bright at the shore and dark at the center, on a near-black background.">
 <style>
 html{background:#050607}
@@ -120,11 +121,11 @@ body{background:radial-gradient(120% 90% at 35% 30%,#14110D 0%,#0A0908 45%,#0404
 <noscript><style>.dp-wait{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
-<a class="dp-skip" href="/maps/listings/">Skip to listings</a>
+<a class="dp-skip" href="/listings/">Skip to listings</a>
 <nav class="dp-bar dp-wait" aria-label="Depths">
-  <a class="dp-brand" href="/maps/" aria-current="page">Depths</a>
+  <a class="dp-brand" href="/" aria-current="page">Depths</a>
   <div class="dp-links">
-    <a href="/maps/listings/">Listings</a><span class="dp-dot" aria-hidden="true">·</span><a href="https://docs.google.com/forms/d/e/1FAIpQLSdCVvfZhGBOWYoBWqi4KKiIOWGhvciJ8SzBLHKbzEe-Zdh50A/viewform?usp=publish-editor" target="_blank" rel="noopener">Contact<span class="dp-sr"> (opens in a new tab)</span></a>
+    <a href="/listings/">Listings</a><span class="dp-dot" aria-hidden="true">·</span><a href="https://docs.google.com/forms/d/e/1FAIpQLSdCVvfZhGBOWYoBWqi4KKiIOWGhvciJ8SzBLHKbzEe-Zdh50A/viewform?usp=publish-editor" target="_blank" rel="noopener">Contact<span class="dp-sr"> (opens in a new tab)</span></a>
   </div>
 </nav>
 
@@ -178,7 +179,7 @@ body{background:radial-gradient(120% 90% at 35% 30%,#14110D 0%,#0A0908 45%,#0404
 </div>
 <h1 id="title"><span class="t1">Depths:</span> <span class="t2">Lake Maps - Tom Stafki</span></h1>
 <div class="dp-cta dp-wait">
-  <a class="dp-btn" href="/maps/listings/">Browse the maps</a>
+  <a class="dp-btn" href="/listings/">Browse the maps</a>
   <a class="dp-text" href="https://docs.google.com/forms/d/e/1FAIpQLSdCVvfZhGBOWYoBWqi4KKiIOWGhvciJ8SzBLHKbzEe-Zdh50A/viewform?usp=publish-editor" target="_blank" rel="noopener">Ask about a custom map<span class="dp-sr"> (opens in a new tab)</span></a>
 </div>
 <script>
@@ -603,7 +604,7 @@ function skip(){
   if(mode==="intro"){stopLoop(); finishIntro(true); startLoop();}
 }
 addEventListener("pointerdown",skip,{passive:true});
-addEventListener("keydown",skip);
+addEventListener("keydown",e=>{if(e.key==="Tab"||e.metaKey||e.ctrlKey||e.altKey)return;if((e.key==="Enter"||e.key===" ")&&e.target.closest?.("a,button"))return;skip();});
 
 // ---------- visibility: pause clock, CSS animations and rAF together ----------
 document.addEventListener("visibilitychange",()=>{
