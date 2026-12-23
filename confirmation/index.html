@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Thank you — Depths: Lake Maps</title>
+<meta name="description" content="Thank you for your purchase from Depths: Lake Maps by Tom Stafki.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://tomstafki.com/confirmation/">
+<meta name="theme-color" content="#050607">
+
+<!-- ICONS / OG: replace these lines with the exact icon/OG lines from /listings/index.html head (actual URL-encoded asset filenames). -->
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Depths: Lake Maps">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Thank you — Depths: Lake Maps">
+<meta property="og:description" content="Thank you for your purchase from Depths: Lake Maps by Tom Stafki.">
+<meta property="og:url" content="https://tomstafki.com/confirmation/">
+<meta property="og:image" content="https://tomstafki.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Layered brass depth map of a lake, bright at the shore and dark at the center, on a near-black background.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Thank you — Depths: Lake Maps">
+<meta name="twitter:description" content="Thank you for your purchase from Depths: Lake Maps by Tom Stafki.">
+<meta name="twitter:image" content="https://tomstafki.com/assets/og.png">
+<meta name="twitter:image:alt" content="Layered brass depth map of a lake, bright at the shore and dark at the center, on a near-black background.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --void:#050607; --board:#0D0C0B; --brass:#D3B369; --hi:#FFF1C9;
+  --lo:#A88738; --ink:#E9E2D2; --mute:#A79D89; --line:rgba(232,199,122,.16);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;
+  background:radial-gradient(120% 70% at 30% 0%,#17130E 0%,#0A0908 50%,#040404 100%) fixed var(--void);
+  color:var(--ink);font-family:"Jost",system-ui,sans-serif;font-weight:300;line-height:1.6;
+  overflow-x:hidden;
+}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
+
+/* Top bar */
+.bar{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:0 clamp(16px,4vw,40px);
+  padding-left:max(clamp(16px,4vw,40px),env(safe-area-inset-left));
+  padding-right:max(clamp(16px,4vw,40px),env(safe-area-inset-right));
+  border-bottom:1px solid var(--line);background:rgba(5,6,7,.88);
+  font-family:"Jost",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.18em;font-size:12px;
+  white-space:nowrap;
+}
+.bar nav{display:flex;align-items:center;gap:clamp(4px,2vw,20px)}
+.bar a,.foot a{
+  display:inline-flex;align-items:center;min-height:44px;padding:0 6px;
+  color:var(--mute);text-decoration:none;transition:color .3s var(--ease);
+}
+.bar a:hover,.bar a:focus-visible,.foot a:hover,.foot a:focus-visible{color:var(--hi)}
+.bar .mark{font-family:"Italiana",Georgia,serif;font-size:20px;letter-spacing:.18em;color:var(--ink);text-transform:none;padding-left:0}
+
+/* Main column */
+main{
+  flex:1;width:100%;max-width:640px;margin:0 auto;text-align:center;
+  padding:clamp(48px,10vh,96px) clamp(20px,5vw,32px) clamp(32px,5vh,48px);
+}
+.motif{display:block;width:clamp(112px,14vh,128px);height:auto;margin:0 auto 22px}
+.eyebrow{
+  margin:0 0 14px;color:var(--brass);font-weight:400;font-size:12px;
+  letter-spacing:.42em;text-transform:uppercase;padding-left:.42em;
+}
+h1{
+  margin:0 0 24px;color:var(--hi);font-family:"Italiana",Georgia,serif;font-weight:400;
+  font-size:clamp(32px,6vw,52px);line-height:1.15;letter-spacing:.06em;text-wrap:balance;
+}
+.body p{margin:0 auto 16px;max-width:56ch;font-size:clamp(15px,1.6vw,17px)}
+.actions{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:28px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+  padding:14px 34px;border:1px solid var(--brass);border-radius:99px;background:transparent;
+  color:var(--hi);text-decoration:none;font-weight:400;font-size:13px;letter-spacing:.22em;text-transform:uppercase;
+  transition:background-color .3s var(--ease),border-color .3s var(--ease);
+}
+.btn:hover,.btn:focus-visible{background:rgba(211,179,105,.12);border-color:var(--hi)}
+.link{
+  display:inline-flex;align-items:center;min-height:44px;padding:0 6px;
+  color:var(--ink);font-size:15px;text-decoration:underline;text-decoration-color:var(--lo);text-underline-offset:4px;
+  transition:color .3s var(--ease),text-decoration-color .3s var(--ease);
+}
+.link:hover,.link:focus-visible{color:var(--hi);text-decoration-color:var(--hi)}
+
+.nw{white-space:nowrap}
+
+/* Footer */
+.foot{
+  border-top:1px solid var(--line);text-align:center;color:var(--mute);font-size:13px;
+  padding:18px 16px max(18px,env(safe-area-inset-bottom));
+}
+.foot p{margin:0 0 4px}
+.foot nav{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:2px}
+.foot .sep{opacity:.6}
+
+/* Entrance */
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.in{animation:rise .8s var(--ease) both}
+.d1{animation-delay:.05s}.d2{animation-delay:.15s}.d3{animation-delay:.25s}.d4{animation-delay:.35s}.d5{animation-delay:.45s}
+
+@media (max-width:480px){
+  .bar{font-size:11px;letter-spacing:.14em}
+  .bar .mark{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  .in{animation:none;opacity:1;transform:none}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a class="mark" href="/">Depths</a>
+  <nav aria-label="Site">
+    <a href="/listings/">Listings</a>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdCVvfZhGBOWYoBWqi4KKiIOWGhvciJ8SzBLHKbzEe-Zdh50A/viewform?usp=publish-editor" target="_blank" rel="noopener">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <svg class="motif in d1" viewBox="0 0 140 140" width="140" height="140" aria-hidden="true" focusable="false">
+    <path fill="#FFF1C9" d="M70 6C104 4 134 30 133 66C132 102 106 135 68 134C32 133 6 106 7 70C8 36 36 8 70 6Z"/>
+    <path fill="#D3B369" d="M72 22C99 21 119 42 118 68C117 96 96 118 68 117C42 116 22 96 23 70C24 44 46 23 72 22Z"/>
+    <path fill="#A88738" d="M70 39C89 38 103 52 102 70C101 89 87 102 69 101C51 100 39 87 40 69C41 52 53 40 70 39Z"/>
+    <path fill="#0D0C0B" d="M71 55C80 55 87 62 86 71C85 80 78 86 69 85C60 84 55 78 55 69C56 61 62 55 71 55Z"/>
+  </svg>
+
+  <p class="eyebrow in d2">DEPTHS — LAKE MAPS</p>
+  <h1 class="in d2">Thank you for your purchase.</h1>
+
+  <div class="body in d3">
+    <p>Your payment was processed securely through Stripe, and your receipt is on its way from Stripe to the email you used at checkout.</p>
+    <p>Your map will be prepared with care and shipped out the best way. If anything about your order needs attention, reach out through the contact form and we'll take it from there.</p>
+  </div>
+
+  <div class="actions in d4">
+    <a class="btn" href="/listings/">Browse more maps</a>
+    <a class="link" href="https://docs.google.com/forms/d/e/1FAIpQLSdCVvfZhGBOWYoBWqi4KKiIOWGhvciJ8SzBLHKbzEe-Zdh50A/viewform?usp=publish-editor" target="_blank" rel="noopener">Questions about your order? <span class="nw">Contact us →</span></a>
+  </div>
+</main>
+
+<footer class="foot in d5">
+  <p>Depths — Lake Maps by Tom Stafki</p>
+  <nav aria-label="Footer">
+    <a href="/">Home</a><span class="sep" aria-hidden="true">·</span>
+    <a href="/listings/">Listings</a><span class="sep" aria-hidden="true">·</span>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdCVvfZhGBOWYoBWqi4KKiIOWGhvciJ8SzBLHKbzEe-Zdh50A/viewform?usp=publish-editor" target="_blank" rel="noopener">Contact</a>
+  </nav>
+</footer>
+
+</body>
+</html>
