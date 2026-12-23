@@ -4,26 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#050607">
-<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Listings — Depths: Lake Maps</title>
 <meta name="description" content="Laser-cut layered lake depth maps. Browse available maps, sizes and prices.">
-<link rel="canonical" href="https://tomstafki.com/listings/">
-<link rel="icon" href="/assets/Depths%20Lake%20Maps%20%E2%80%94%20Favicon%201080.png" type="image/png" sizes="1080x1080">
-<link rel="apple-touch-icon" href="/assets/Depths%20Lake%20Maps%20%E2%80%94%20Apple%20Touch%20Icon.png">
+<link rel="canonical" href="https://www.jstafki.com/maps/listings/">
+<link rel="icon" href="/assets/maps/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/assets/maps/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Depths: Lake Maps">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Listings — Depths: Lake Maps">
 <meta property="og:description" content="Laser-cut layered lake depth maps. Browse available maps, sizes and prices.">
-<meta property="og:url" content="https://tomstafki.com/listings/">
-<meta property="og:image" content="https://tomstafki.com/assets/Depths%20Lake%20Maps%20%E2%80%94%20OG%20Card.png">
+<meta property="og:url" content="https://www.jstafki.com/maps/listings/">
+<meta property="og:image" content="https://www.jstafki.com/assets/maps/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Layered brass depth map of a lake, bright at the shore and dark at the center, on a near-black background.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Listings — Depths: Lake Maps">
 <meta name="twitter:description" content="Laser-cut layered lake depth maps. Browse available maps, sizes and prices.">
-<meta name="twitter:image" content="https://tomstafki.com/assets/Depths%20Lake%20Maps%20%E2%80%94%20OG%20Card.png">
+<meta name="twitter:image" content="https://www.jstafki.com/assets/maps/og.png">
 <meta name="twitter:image:alt" content="Layered brass depth map of a lake, bright at the shore and dark at the center, on a near-black background.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -95,6 +94,14 @@ html{scroll-padding-top:72px}
 .inquire{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;margin-top:auto;padding:0 2px;color:var(--brass);
   font-size:.74rem;font-weight:400;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;transition:color .3s}
 .price~.inquire{margin-top:-.5rem}
+.actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-top:auto}
+.price~.actions{margin-top:-.5rem}
+.actions .inquire{margin-top:0}
+.buy{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:auto;padding:0 22px;border:1px solid var(--brass);border-radius:99px;
+  background:linear-gradient(180deg,#E2C57F,var(--lo));color:var(--void);font-size:.74rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;
+  box-shadow:0 6px 18px -8px rgba(232,199,122,.45);transition:background .3s,box-shadow .3s}
+.buy:hover,.buy:focus-visible{background:linear-gradient(180deg,var(--hi),#E2C57F);box-shadow:0 8px 22px -8px rgba(232,199,122,.6)}
+.buy:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
 .dp-foot{max-width:1080px;margin:0 auto;padding:28px clamp(16px,4vw,32px) calc(40px + env(safe-area-inset-bottom));border-top:1px solid var(--line);
   text-align:center;color:var(--mute);font-size:.8rem;letter-spacing:.06em}
 .dp-foot p{margin:0}
@@ -107,9 +114,9 @@ html{scroll-padding-top:72px}
 </head>
 <body>
 <nav class="dp-bar" aria-label="Depths">
-  <a class="dp-brand" href="/">Depths</a>
+  <a class="dp-brand" href="/maps/">Depths</a>
   <div class="dp-links">
-    <a href="/listings/" aria-current="page">Listings</a><span class="dp-dot" aria-hidden="true">·</span><a href="https://docs.google.com/forms/d/e/1FAIpQLSdCVvfZhGBOWYoBWqi4KKiIOWGhvciJ8SzBLHKbzEe-Zdh50A/viewform?usp=publish-editor" target="_blank" rel="noopener">Contact<span class="dp-sr"> (opens in a new tab)</span></a>
+    <a href="/maps/listings/" aria-current="page">Listings</a><span class="dp-dot" aria-hidden="true">·</span><a href="https://docs.google.com/forms/d/e/1FAIpQLSdCVvfZhGBOWYoBWqi4KKiIOWGhvciJ8SzBLHKbzEe-Zdh50A/viewform?usp=publish-editor" target="_blank" rel="noopener">Contact<span class="dp-sr"> (opens in a new tab)</span></a>
   </div>
 </nav>
 <header>
@@ -121,7 +128,7 @@ html{scroll-padding-top:72px}
 <main id="list" aria-live="polite"><noscript><p class="note">Please enable JavaScript to view the maps.</p></noscript></main>
 <footer class="dp-foot">
   <p>Depths — Lake Maps by Tom Stafki</p>
-  <p class="dp-foot-links"><a href="/">Home</a><span aria-hidden="true">·</span><a href="/listings/">Listings</a><span aria-hidden="true">·</span><a href="https://docs.google.com/forms/d/e/1FAIpQLSdCVvfZhGBOWYoBWqi4KKiIOWGhvciJ8SzBLHKbzEe-Zdh50A/viewform?usp=publish-editor" target="_blank" rel="noopener">Contact<span class="dp-sr"> (opens in a new tab)</span></a></p>
+  <p class="dp-foot-links"><a href="/maps/">Home</a><span aria-hidden="true">·</span><a href="/maps/listings/">Listings</a><span aria-hidden="true">·</span><a href="https://docs.google.com/forms/d/e/1FAIpQLSdCVvfZhGBOWYoBWqi4KKiIOWGhvciJ8SzBLHKbzEe-Zdh50A/viewform?usp=publish-editor" target="_blank" rel="noopener">Contact<span class="dp-sr"> (opens in a new tab)</span></a></p>
   <p><a href="https://www.jstafki.com/">Part of jstafki.com</a></p>
 </footer>
 
@@ -130,6 +137,7 @@ html{scroll-padding-top:72px}
 const CSV_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vRK0RsfIfXQ0q6vDFgScUqaPHyPIBx9-rIjIktzi0brP-cZXPf3oazP9iAlTz-lfazi3ivE1cOOGphv/pub?output=csv";
 const UNIT="";            // appended to bare-number sizes, e.g. '"' for inches
 const FORM_URL="https://docs.google.com/forms/d/e/1FAIpQLSdCVvfZhGBOWYoBWqi4KKiIOWGhvciJ8SzBLHKbzEe-Zdh50A/viewform?usp=publish-editor";   // owner's Google Form: the only contact route
+const BUY_COL=10;         // column K (0-based index 10): Stripe payment link per listing
 const MAX_IMAGES=5;       // images per card; fewer is fine, missing ones are simply not shown
 const REDUCED=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const list=document.getElementById("list");
@@ -161,9 +169,12 @@ function imagesFrom(r,cols){        // any image/photo/picture columns; cells ma
   const out=[];
   for(const c of cols) for(const tok of (r[c]||"").split(/[\s|;]+|,(?=\s*https?:)/)){
     const u=tok.trim().replace(/,+$/,"");
-    if(/^https:\/\//i.test(u)||/\.(jpe?g|png|webp|gif|avif)(\?.*)?$/i.test(u)){const f=fixUrl(u);if(!out.includes(f))out.push(f)}
+    if(/^https?:\/\//i.test(u)||/\.(jpe?g|png|webp|gif|avif)(\?.*)?$/i.test(u)){const f=fixUrl(u);if(!out.includes(f))out.push(f)}
   }
   return out.slice(0,MAX_IMAGES);
+}
+function stripeUrl(u){              // only accept https Stripe links; anything else = no buy button
+  try{const x=new URL(u.trim());return x.protocol==="https:"&&/(^|\.)stripe\.com$/i.test(x.hostname)?x.href:""}catch{return ""}
 }
 const fmtSize=(h,w)=>[h,w].filter(Boolean).map(v=>/^\d+(\.\d+)?$/.test(v)?v+UNIT:v).join(" × ");
 function fmtPrice(p){
@@ -182,6 +193,7 @@ function carousel(urls,title,card){
   const go=i=>track.scrollTo({left:((i+n())%n())*track.clientWidth,behavior:REDUCED?"auto":"smooth"});
   function sync(){
     const i=cur();
+    [...dots.children].forEach((b,k)=>b.toggleAttribute("aria-current",k===i)); 
     [...dots.children].forEach((b,k)=>b.setAttribute("aria-current",String(k===i)));
     count.textContent=(i+1)+" / "+n();
   }
@@ -230,7 +242,15 @@ function render(rows){
     const ask=el("a","inquire","Inquire about this map");    // static link, no prefill; DOM nodes only
     ask.href=FORM_URL; ask.target="_blank"; ask.rel="noopener";
     ask.setAttribute("aria-label","Inquire about this map: "+title+" (opens in a new tab)");
-    body.append(ask);
+    const actions=el("div","actions"); actions.append(ask);
+    const buyUrl=stripeUrl(g(r,BUY_COL));
+    if(buyUrl){
+      const buy=el("a","buy","Buy");
+      buy.href=buyUrl; buy.target="_blank"; buy.rel="noopener";
+      buy.setAttribute("aria-label","Buy "+title+(price?" for "+fmtPrice(price):"")+" (opens secure checkout in a new tab)");
+      actions.append(buy);
+    }
+    body.append(actions);
     card.append(body); cards.push(card);
   });
   if(!cards.length) return note("New maps are on the way. Check back soon.");
@@ -238,12 +258,10 @@ function render(rows){
 }
 
 note("Loading maps…");
-const ctl=new AbortController(),to=setTimeout(()=>ctl.abort(),15000);
-fetch(CSV_URL+"&_="+Date.now(),{signal:ctl.signal})
+fetch(CSV_URL+"&_="+Date.now())
   .then(r=>{if(!r.ok)throw new Error(r.status);return r.text()})
   .then(t=>render(parseCSV(t.replace(/^\uFEFF/,""))))
-  .catch(()=>note("The listings couldn't be loaded right now. Please try again in a moment."))
-  .finally(()=>clearTimeout(to));
+  .catch(()=>note("The listings couldn't be loaded right now. Please try again in a moment."));
 </script>
 </body>
 </html>
